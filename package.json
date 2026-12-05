@@ -57,11 +57,11 @@
     "probe:integrations": "./buddy integrations:probe"
   },
   "dependencies": {
-    "@stacksjs/actions": "^0.75.770",
-    "@stacksjs/env": "^0.75.770",
-    "@stacksjs/path": "^0.75.770",
-    "@stacksjs/stx": "0.2.1000",
-    "stacks": "^0.75.770"
+    "@stacksjs/actions": "^0.75.795",
+    "@stacksjs/env": "^0.75.795",
+    "@stacksjs/path": "^0.75.795",
+    "@stacksjs/stx": "0.2.1012",
+    "stacks": "^0.75.795"
   },
   "workspaces": [
     "storage/framework",
@@ -77,11 +77,11 @@
     "commit-msg": "bun x gitlint --edit \"$1\""
   },
   "devDependencies": {
-    "@actions/expressions": "0.3.61",
-    "@stacksjs/components": "0.2.1000",
-    "better-dx": "^0.2.41",
-    "bun-plugin-stx": "0.2.1000",
-    "ts-maps": "^0.5.12"
+    "@actions/expressions": "0.3.62",
+    "@stacksjs/components": "0.2.1012",
+    "better-dx": "^0.2.44",
+    "bun-plugin-stx": "0.2.1012",
+    "ts-maps": "^0.5.17"
   },
   "overrides": {
     "ts-images": "0.2.35",
